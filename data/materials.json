@@ -1,0 +1,955 @@
+[
+ {
+  "id": "graphene",
+  "name": "Graphene",
+  "short": "Graphene",
+  "type": "semimetal",
+  "kind": "semimetal",
+  "lattice": "Hexagonal layer",
+  "planar": true,
+  "about": "One layer of carbon, two atoms in the cell. Its bands touch at a single point, K. That makes it the best place to learn why the path and the k-mesh matter.",
+  "suggested": "GMKG",
+  "window": [
+   -20,
+   10
+  ],
+  "bond": 1.6,
+  "cell": [
+   [
+    2.46,
+    0.0,
+    0.0
+   ],
+   [
+    -1.23,
+    2.130422,
+    0.0
+   ],
+   [
+    0.0,
+    -0.0,
+    15.0
+   ]
+  ],
+  "atoms": [
+   {
+    "el": "C",
+    "f": [
+     0.0,
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "el": "C",
+    "f": [
+     0.666667,
+     0.333333,
+     0.5
+    ]
+   }
+  ],
+  "special": {
+   "G": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "K": [
+    0.333333,
+    0.333333,
+    0.0
+   ],
+   "M": [
+    0.5,
+    0.0,
+    0.0
+   ]
+  },
+  "pointNames": {
+   "G": "the centre of the zone, k = 0",
+   "M": "the middle of an edge of the hexagon",
+   "K": "the corner of the hexagon"
+  },
+  "nv": 4,
+  "code": [
+   "atoms = graphene('C2', a=2.46, vacuum=7.5)"
+  ],
+  "imports": [
+   "from ase.build import graphene"
+  ],
+  "set": {
+   "ecut": 500,
+   "k": [
+    12,
+    12,
+    1
+   ],
+   "width": 0.01,
+   "nbands": 16,
+   "show": 8
+  }
+ },
+ {
+  "id": "hbn",
+  "name": "Boron nitride, one layer",
+  "short": "h-BN",
+  "type": "insulator",
+  "kind": "insulator",
+  "lattice": "Hexagonal layer",
+  "planar": true,
+  "about": "The same honeycomb as graphene, but the two atoms are different. That difference opens a large gap at K, where graphene has none.",
+  "suggested": "GMKG",
+  "window": [
+   -20,
+   10
+  ],
+  "bond": 1.6,
+  "cell": [
+   [
+    2.5,
+    0.0,
+    0.0
+   ],
+   [
+    -1.25,
+    2.165064,
+    0.0
+   ],
+   [
+    0.0,
+    -0.0,
+    15.0
+   ]
+  ],
+  "atoms": [
+   {
+    "el": "B",
+    "f": [
+     0.0,
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "el": "N",
+    "f": [
+     0.666667,
+     0.333333,
+     0.5
+    ]
+   }
+  ],
+  "special": {
+   "G": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "K": [
+    0.333333,
+    0.333333,
+    0.0
+   ],
+   "M": [
+    0.5,
+    0.0,
+    0.0
+   ]
+  },
+  "pointNames": {
+   "G": "the centre of the zone, k = 0",
+   "M": "the middle of an edge of the hexagon",
+   "K": "the corner of the hexagon"
+  },
+  "nv": 4,
+  "code": [
+   "atoms = graphene('BN', a=2.50, vacuum=7.5)"
+  ],
+  "imports": [
+   "from ase.build import graphene"
+  ],
+  "set": {
+   "ecut": 500,
+   "k": [
+    12,
+    12,
+    1
+   ],
+   "width": 0.01,
+   "nbands": 16,
+   "show": 8
+  },
+  "exp": 6.1,
+  "expNote": "The measured 6.1 eV is an optical gap, so it includes the attraction between electron and hole (Elias et al., Nature Communications 10, 2639, 2019). At Γ the lowest empty state floats in the vacuum above the sheet, and in PBE it sits almost level with K.",
+  "missHint": "The filled bands peak at K, and the lowest empty states at K and Γ are almost level."
+ },
+ {
+  "id": "mos2",
+  "name": "MoS₂, one layer",
+  "short": "MoS₂ layer",
+  "type": "semiconductor",
+  "kind": "semiconductor",
+  "lattice": "Hexagonal layer",
+  "planar": true,
+  "about": "A single layer of molybdenum disulfide has a direct gap at K. Compare it with the bulk crystal, where the gap becomes indirect.",
+  "suggested": "GMKG",
+  "window": [
+   -7,
+   5
+  ],
+  "bond": 2.6,
+  "cell": [
+   [
+    3.16,
+    0.0,
+    0.0
+   ],
+   [
+    -1.58,
+    2.73664,
+    0.0
+   ],
+   [
+    0.0,
+    -0.0,
+    18.17
+   ]
+  ],
+  "atoms": [
+   {
+    "el": "Mo",
+    "f": [
+     0.0,
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "el": "S",
+    "f": [
+     0.666667,
+     0.333333,
+     0.587232
+    ]
+   },
+   {
+    "el": "S",
+    "f": [
+     0.666667,
+     0.333333,
+     0.412768
+    ]
+   }
+  ],
+  "special": {
+   "G": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "K": [
+    0.333333,
+    0.333333,
+    0.0
+   ],
+   "M": [
+    0.5,
+    0.0,
+    0.0
+   ]
+  },
+  "pointNames": {
+   "G": "the centre of the zone, k = 0",
+   "M": "the middle of an edge of the hexagon",
+   "K": "the corner of the hexagon"
+  },
+  "nv": 13,
+  "code": [
+   "atoms = mx2('MoS2', kind='2H', a=3.16, thickness=3.17, vacuum=7.5)"
+  ],
+  "imports": [
+   "from ase.build import mx2"
+  ],
+  "set": {
+   "ecut": 500,
+   "k": [
+    12,
+    12,
+    1
+   ],
+   "width": 0.01,
+   "nbands": 28,
+   "show": 20
+  },
+  "exp": 1.9,
+  "expNote": "The measured 1.90 eV is an optical gap (Mak et al., Physical Review Letters 105, 136805, 2010). Electron and hole attract each other strongly in a layer, so the gap that HSE06 describes is larger than the optical one.",
+  "missHint": "Both band edges are at K."
+ },
+ {
+  "id": "mos2bulk",
+  "name": "MoS₂, bulk 2H crystal",
+  "short": "MoS₂ bulk",
+  "type": "semiconductor",
+  "kind": "semiconductor",
+  "lattice": "Hexagonal",
+  "planar": false,
+  "about": "Two MoS₂ layers per cell, held together by weak van der Waals forces. The gap is indirect: the top of the filled bands moves from K to Γ.",
+  "suggested": "GMKGALHA",
+  "window": [
+   -7,
+   5
+  ],
+  "bond": 2.6,
+  "cell": [
+   [
+    3.16,
+    0.0,
+    0.0
+   ],
+   [
+    -1.58,
+    2.73664,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    12.29
+   ]
+  ],
+  "atoms": [
+   {
+    "el": "Mo",
+    "f": [
+     0.333333,
+     0.666667,
+     0.25
+    ]
+   },
+   {
+    "el": "Mo",
+    "f": [
+     0.666667,
+     0.333333,
+     0.75
+    ]
+   },
+   {
+    "el": "S",
+    "f": [
+     0.666667,
+     0.333333,
+     0.379
+    ]
+   },
+   {
+    "el": "S",
+    "f": [
+     0.666667,
+     0.333333,
+     0.121
+    ]
+   },
+   {
+    "el": "S",
+    "f": [
+     0.333333,
+     0.666667,
+     0.621
+    ]
+   },
+   {
+    "el": "S",
+    "f": [
+     0.333333,
+     0.666667,
+     0.879
+    ]
+   }
+  ],
+  "special": {
+   "G": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "A": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "H": [
+    0.333333,
+    0.333333,
+    0.5
+   ],
+   "K": [
+    0.333333,
+    0.333333,
+    0.0
+   ],
+   "L": [
+    0.5,
+    0.0,
+    0.5
+   ],
+   "M": [
+    0.5,
+    0.0,
+    0.0
+   ]
+  },
+  "pointNames": {
+   "G": "the centre of the zone, k = 0",
+   "A": "the centre of the top face",
+   "H": "a corner of the top face",
+   "K": "the corner of the hexagon",
+   "L": "the middle of an edge of the top face",
+   "M": "the middle of an edge of the hexagon"
+  },
+  "nv": 26,
+  "code": [
+   "atoms = Atoms('Mo2S4', cell=[3.16, 3.16, 12.29, 90, 90, 120], pbc=True,",
+   "              scaled_positions=[(1/3, 2/3, 1/4), (2/3, 1/3, 3/4),",
+   "                                (2/3, 1/3, 0.379), (2/3, 1/3, 0.121),",
+   "                                (1/3, 2/3, 0.621), (1/3, 2/3, 0.879)])"
+  ],
+  "imports": [
+   "from ase import Atoms"
+  ],
+  "set": {
+   "ecut": 500,
+   "k": [
+    9,
+    9,
+    2
+   ],
+   "width": 0.01,
+   "nbands": 50,
+   "show": 38
+  },
+  "exp": 1.29,
+  "expNote": "The measured indirect gap is 1.29 eV (Mak et al., Physical Review Letters 105, 136805, 2010).",
+  "missHint": "The filled bands peak at Γ. The lowest empty state lies on the line from Γ to K."
+ },
+ {
+  "id": "si",
+  "name": "Silicon",
+  "short": "Silicon",
+  "type": "semiconductor",
+  "kind": "semiconductor",
+  "lattice": "Cubic, face-centred",
+  "planar": false,
+  "about": "The classic semiconductor. The gap is indirect, and its lower edge sits on the line from Γ to X, not at a labelled point. Leave X out and you will report the wrong gap.",
+  "suggested": "LGXWKG",
+  "window": [
+   -13,
+   8
+  ],
+  "bond": 2.5,
+  "cell": [
+   [
+    0.0,
+    2.7155,
+    2.7155
+   ],
+   [
+    2.7155,
+    0.0,
+    2.7155
+   ],
+   [
+    2.7155,
+    2.7155,
+    0.0
+   ]
+  ],
+  "atoms": [
+   {
+    "el": "Si",
+    "f": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "el": "Si",
+    "f": [
+     0.25,
+     0.25,
+     0.25
+    ]
+   }
+  ],
+  "special": {
+   "G": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "K": [
+    0.375,
+    0.375,
+    0.75
+   ],
+   "L": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "U": [
+    0.625,
+    0.25,
+    0.625
+   ],
+   "W": [
+    0.5,
+    0.25,
+    0.75
+   ],
+   "X": [
+    0.5,
+    0.0,
+    0.5
+   ]
+  },
+  "pointNames": {
+   "G": "the centre of the zone, k = 0",
+   "K": "the middle of an edge between two hexagons",
+   "L": "the centre of a hexagonal face",
+   "U": "the middle of an edge between a hexagon and a square. It equals K shifted by a reciprocal vector",
+   "W": "a corner, where one square and two hexagons meet",
+   "X": "the centre of a square face"
+  },
+  "nv": 4,
+  "code": [
+   "atoms = bulk('Si', 'diamond', a=5.431)"
+  ],
+  "imports": [
+   "from ase.build import bulk"
+  ],
+  "set": {
+   "ecut": 400,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "width": 0.01,
+   "nbands": 16,
+   "show": 8
+  },
+  "exp": 1.17,
+  "expNote": "The measured gap is 1.17 eV near 0 K and about 1.12 eV at room temperature.",
+  "missHint": "The lowest empty state lies on the line from Γ to X, about 85 % of the way.",
+  "cubic": 5.431
+ },
+ {
+  "id": "gaas",
+  "name": "Gallium arsenide",
+  "short": "GaAs",
+  "type": "semiconductor",
+  "kind": "semiconductor",
+  "lattice": "Cubic, face-centred",
+  "planar": false,
+  "about": "Silicon’s structure with two kinds of atoms. The gap is direct at Γ, which is why GaAs emits light well and silicon does not.",
+  "suggested": "LGXWKG",
+  "window": [
+   -14,
+   8
+  ],
+  "bond": 2.6,
+  "cell": [
+   [
+    0.0,
+    2.8265,
+    2.8265
+   ],
+   [
+    2.8265,
+    0.0,
+    2.8265
+   ],
+   [
+    2.8265,
+    2.8265,
+    0.0
+   ]
+  ],
+  "atoms": [
+   {
+    "el": "Ga",
+    "f": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "el": "As",
+    "f": [
+     0.25,
+     0.25,
+     0.25
+    ]
+   }
+  ],
+  "special": {
+   "G": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "K": [
+    0.375,
+    0.375,
+    0.75
+   ],
+   "L": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "U": [
+    0.625,
+    0.25,
+    0.625
+   ],
+   "W": [
+    0.5,
+    0.25,
+    0.75
+   ],
+   "X": [
+    0.5,
+    0.0,
+    0.5
+   ]
+  },
+  "pointNames": {
+   "G": "the centre of the zone, k = 0",
+   "K": "the middle of an edge between two hexagons",
+   "L": "the centre of a hexagonal face",
+   "U": "the middle of an edge between a hexagon and a square. It equals K shifted by a reciprocal vector",
+   "W": "a corner, where one square and two hexagons meet",
+   "X": "the centre of a square face"
+  },
+  "nv": 4,
+  "code": [
+   "atoms = bulk('GaAs', 'zincblende', a=5.653)"
+  ],
+  "imports": [
+   "from ase.build import bulk"
+  ],
+  "set": {
+   "ecut": 500,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "width": 0.01,
+   "nbands": 22,
+   "show": 14
+  },
+  "exp": 1.52,
+  "expNote": "The measured gap is 1.52 eV near 0 K and about 1.42 eV at room temperature.",
+  "missHint": "Both band edges are at Γ.",
+  "cubic": 5.653
+ },
+ {
+  "id": "al",
+  "name": "Aluminium",
+  "short": "Aluminium",
+  "type": "metal",
+  "kind": "metal",
+  "lattice": "Cubic, face-centred",
+  "planar": false,
+  "about": "A metal whose electrons are almost free. The bands look like a parabola that has been folded back into the zone, with small gaps where it meets the boundary.",
+  "suggested": "GXWKGL",
+  "window": [
+   -12,
+   12
+  ],
+  "bond": 0,
+  "cell": [
+   [
+    0.0,
+    2.025,
+    2.025
+   ],
+   [
+    2.025,
+    0.0,
+    2.025
+   ],
+   [
+    2.025,
+    2.025,
+    0.0
+   ]
+  ],
+  "atoms": [
+   {
+    "el": "Al",
+    "f": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "special": {
+   "G": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "K": [
+    0.375,
+    0.375,
+    0.75
+   ],
+   "L": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "U": [
+    0.625,
+    0.25,
+    0.625
+   ],
+   "W": [
+    0.5,
+    0.25,
+    0.75
+   ],
+   "X": [
+    0.5,
+    0.0,
+    0.5
+   ]
+  },
+  "pointNames": {
+   "G": "the centre of the zone, k = 0",
+   "K": "the middle of an edge between two hexagons",
+   "L": "the centre of a hexagonal face",
+   "U": "the middle of an edge between a hexagon and a square. It equals K shifted by a reciprocal vector",
+   "W": "a corner, where one square and two hexagons meet",
+   "X": "the centre of a square face"
+  },
+  "nv": 2,
+  "code": [
+   "atoms = bulk('Al', 'fcc', a=4.05)"
+  ],
+  "imports": [
+   "from ase.build import bulk"
+  ],
+  "set": {
+   "ecut": 400,
+   "k": [
+    16,
+    16,
+    16
+   ],
+   "width": 0.05,
+   "nbands": 16,
+   "show": 8
+  },
+  "cubic": 4.05
+ },
+ {
+  "id": "na",
+  "name": "Sodium",
+  "short": "Sodium",
+  "type": "metal",
+  "kind": "metal",
+  "lattice": "Cubic, body-centred",
+  "planar": false,
+  "about": "One outer electron per atom, and close to a free-electron gas. Its zone is a rhombic dodecahedron: twelve equal faces.",
+  "suggested": "GHNGPH",
+  "window": [
+   -4,
+   16
+  ],
+  "bond": 0,
+  "cell": [
+   [
+    -2.145,
+    2.145,
+    2.145
+   ],
+   [
+    2.145,
+    -2.145,
+    2.145
+   ],
+   [
+    2.145,
+    2.145,
+    -2.145
+   ]
+  ],
+  "atoms": [
+   {
+    "el": "Na",
+    "f": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "special": {
+   "G": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "H": [
+    0.5,
+    -0.5,
+    0.5
+   ],
+   "N": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "P": [
+    0.25,
+    0.25,
+    0.25
+   ]
+  },
+  "pointNames": {
+   "G": "the centre of the zone, k = 0",
+   "H": "a corner where four edges meet",
+   "P": "a corner where three edges meet",
+   "N": "the centre of a face"
+  },
+  "nv": 4,
+  "code": [
+   "atoms = bulk('Na', 'bcc', a=4.29)"
+  ],
+  "imports": [
+   "from ase.build import bulk"
+  ],
+  "set": {
+   "ecut": 400,
+   "k": [
+    12,
+    12,
+    12
+   ],
+   "width": 0.05,
+   "nbands": 20,
+   "show": 8
+  },
+  "cubic": 4.29
+ },
+ {
+  "id": "cscl",
+  "name": "Caesium chloride",
+  "short": "CsCl",
+  "type": "insulator",
+  "kind": "insulator",
+  "lattice": "Cubic, simple",
+  "planar": false,
+  "about": "A salt with one of each atom in a simple cube, so the zone is a cube too. The filled bands are flat: the electrons stay close to the chlorine.",
+  "suggested": "GXMGRX",
+  "window": [
+   -13,
+   12
+  ],
+  "bond": 0,
+  "cell": [
+   [
+    4.12,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    4.12,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    4.12
+   ]
+  ],
+  "atoms": [
+   {
+    "el": "Cs",
+    "f": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "el": "Cl",
+    "f": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "special": {
+   "G": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "M": [
+    0.5,
+    0.5,
+    0.0
+   ],
+   "R": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "X": [
+    0.0,
+    0.5,
+    0.0
+   ]
+  },
+  "pointNames": {
+   "G": "the centre of the zone, k = 0",
+   "M": "the middle of an edge",
+   "R": "a corner of the cube",
+   "X": "the centre of a face"
+  },
+  "nv": 8,
+  "code": [
+   "atoms = bulk('CsCl', 'cesiumchloride', a=4.12)"
+  ],
+  "imports": [
+   "from ase.build import bulk"
+  ],
+  "set": {
+   "ecut": 500,
+   "k": [
+    6,
+    6,
+    6
+   ],
+   "width": 0.01,
+   "nbands": 24,
+   "show": 16
+  },
+  "exp": 8.35,
+  "expNote": "The measured gap is about 8.35 eV at 80 K.",
+  "missHint": "Both band edges are at Γ.",
+  "cubic": 4.12
+ }
+]

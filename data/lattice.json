@@ -1,0 +1,30 @@
+[
+ {
+  "id": "si",
+  "name": "Silicon",
+  "exp": 5.431,
+  "LDA": 5.4067,
+  "PBE": 5.4754
+ },
+ {
+  "id": "gaas",
+  "name": "GaAs",
+  "exp": 5.653,
+  "LDA": 5.6317,
+  "PBE": 5.7683
+ },
+ {
+  "id": "al",
+  "name": "Aluminium",
+  "exp": 4.05,
+  "LDA": 3.9862,
+  "PBE": 4.0422
+ },
+ {
+  "id": "graphene",
+  "name": "Graphene",
+  "exp": 2.46,
+  "LDA": 2.4461,
+  "PBE": 2.4678
+ }
+]
