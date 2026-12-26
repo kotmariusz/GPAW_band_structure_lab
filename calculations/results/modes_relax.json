@@ -1,0 +1,1 @@
+{"benzene": {"fd": [{"mode": "fd", "calls": 25, "seconds": 60.1, "bond": 1.397}], "lcao fd": [{"mode": "lcao", "calls": 17, "seconds": 27.1, "bond": 1.4086}, {"mode": "fd", "calls": 14, "seconds": 31.1, "bond": 1.3968}]}, "silicon": {"pw": {"energy": 2.5, "forces": 0.0}, "lcao": {"energy": 29.3, "forces": 8.1}}}

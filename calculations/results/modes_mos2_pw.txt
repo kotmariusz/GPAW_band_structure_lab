@@ -1,0 +1,324 @@
+  __  _  _
+ | _ |_)|_||  |
+ |__||  | ||/\| - 26.11.0
+
+User:   ???@vm
+Date:   Sat Dec 26 15:30:10 2026
+Arch:   x86_64
+Pid:    1508
+CWD:    /root/work/calc
+units:  Angstrom and eV
+cores:  4
+OpenMP: False
+
+Versions:
+  Python: 3.12.16
+  ASE:    3.30.0
+  Numpy:  2.5.5
+  Scipy:  1.18.1
+  Libxc:  7.2.2
+
+Paths:
+  gpaw:  /root/mamba/envs/gpaw26/lib/python3.12/site-packages/gpaw
+  _gpaw: /root/mamba/envs/gpaw26/lib/python3.12/site-packages/
+        _gpaw.cpython-312-x86_64-linux-gnu.so
+  ase:   /root/mamba/envs/gpaw26/lib/python3.12/site-packages/ase
+  numpy: /root/mamba/envs/gpaw26/lib/python3.12/site-packages/numpy
+  scipy: /root/mamba/envs/gpaw26/lib/python3.12/site-packages/scipy
+
+Git-hashes:
+
+OMP_NUM_THREADS: 1
+
+
+Environment variables:
+  GPAW_CPUPY:          False
+  GPAW_DEBUG:          False
+  GPAW_MPI_BACKEND:    cgpaw
+  GPAW_MPI_OPTIONS:    None
+  GPAW_NO_C_EXTENSION: False
+  GPAW_NO_GPU_MPI:     False
+  GPAW_TRACE:          False
+  GPAW_USE_GPUS:       False
+
+Input parameters:
+  mode=PW(ecut=500.0),
+  kpts=MonkhorstPack(size=(12, 12, 1), gamma=True),
+  occupations=Occupations(name='fermi-dirac', width=0.01, fixmagmom=False),
+  xc=XC(name='PBE')
+Distributing density over all 4 cores
+
+Diagonalizing LCAO Hamiltonian
+Converting LCAO to pw mode
+                     
+                     
+                     
+                     
+            S        
+                     
+       Mo            
+                     
+            S        
+                     
+                     
+                     
+                     
+
+Atoms  # Å, Bohr magnetons
+|   | symbol |        x |        y |         z |    initial magnetic moments |
+|---|--------|----------|----------|-----------|-----------------------------|
+| 0 |     Mo | 0.000000 | 0.000000 |  9.085000 | ( 0.0000,  0.0000,  0.0000) |
+| 1 |      S | 1.580000 | 0.912213 | 10.670000 | ( 0.0000,  0.0000,  0.0000) |
+| 2 |      S | 1.580000 | 0.912213 |  7.500000 | ( 0.0000,  0.0000,  0.0000) |
+
+
+Unit cell  # Å
+| periodic |         x |         y |         z |   lengths |     angles |
+|----------|-----------|-----------|-----------|-----------|------------|
+|      yes |  3.160000 |  0.000000 |  0.000000 |  3.160000 |  90.000000 |
+|      yes | -1.580000 |  2.736640 |  0.000000 |  3.160000 |  90.000000 |
+|      yes |  0.000000 | -0.000000 | 18.170000 | 18.170000 | 120.000000 |
+
+
+Number of symmetries: 12
+Symmetry operations  # r_c * U_cc + t_c -> r_c
+|    | kind |            matrix            |
+|----|------|------------------------------|
+|  0 |  σ   |  1, 1, 0,  0,-1, 0,  0, 0, 1 |
+|  1 |  C2  |  1, 1, 0,  0,-1, 0,  0, 0,-1 |
+|  2 |  E   |  1, 0, 0,  0, 1, 0,  0, 0, 1 |
+|  3 |  σ   |  1, 0, 0,  0, 1, 0,  0, 0,-1 |
+|  4 |  C3  |  0, 1, 0, -1,-1, 0,  0, 0, 1 |
+|  5 |  S3  |  0, 1, 0, -1,-1, 0,  0, 0,-1 |
+|  6 |  σ   |  0,-1, 0, -1, 0, 0,  0, 0, 1 |
+|  7 |  C2  |  0,-1, 0, -1, 0, 0,  0, 0,-1 |
+|  8 |  σ   | -1, 0, 0,  1, 1, 0,  0, 0, 1 |
+|  9 |  C2  | -1, 0, 0,  1, 1, 0,  0, 0,-1 |
+| 10 |  C3  | -1,-1, 0,  1, 0, 0,  0, 0, 1 |
+| 11 |  S3  | -1,-1, 0,  1, 0, 0,  0, 0,-1 |
+
+BZ-sampling:
+  Number of BZ points: 144
+  Number of IBZ points: 19
+
+  Monkhorst-Pack size: [12, 12, 1]
+  Monkhorst-Pack shift: [0.041666666666666664, 0.041666666666666664, 0.0]
+
+K-points  # in reciprocal-cell coordinates
+|     |                                coordinates |     weight |
+|-----|--------------------------------------------|------------|
+|   0 | ( -0.00000000,  -0.00000000,   0.00000000) | 0.00694444 |
+|   1 | (  0.08333333,  -0.00000000,   0.00000000) | 0.04166667 |
+|   2 | (  0.16666667,  -0.08333333,   0.00000000) | 0.04166667 |
+|   3 | (  0.16666667,  -0.00000000,   0.00000000) | 0.04166667 |
+|   4 | (  0.25000000,  -0.08333333,   0.00000000) | 0.08333333 |
+|   5 | (  0.25000000,  -0.00000000,   0.00000000) | 0.04166667 |
+|   6 | (  0.33333333,  -0.16666667,   0.00000000) | 0.04166667 |
+|   7 | (  0.33333333,  -0.08333333,   0.00000000) | 0.08333333 |
+|   8 | (  0.33333333,  -0.00000000,   0.00000000) | 0.04166667 |
+|   9 | (  0.33333333,   0.33333333,   0.00000000) | 0.01388889 |
+| ... |                                            |            |
+|  18 | (  0.50000000,   0.50000000,   0.00000000) | 0.02083333 |
+
+Plane wave coefficients: 4000
+Cutoff: 500.0 eV
+
+Spin-components: 1 (collinear spins)
+Bands:           20
+Projectors:      16
+Spin-degeneracy: 2
+Datatype:        complex128
+
+Memory:
+  Storage: CPU
+  Wave functions: 24_192_320 bytes (6_048_080 per core)
+  Projectors: 27_821_168 bytes (6_955_292 per core)
+
+Parallelization:
+  kpt/spin: 4
+  domain:   1
+  band:     1
+
+Density:
+  Valence electrons: 26.0
+  Components: 1
+  Grid points: [18 18 96]
+  Charge: 0.0  # |e|
+
+Potential:
+  Grid points: [18 18 96]
+
+species:
+  Mo:
+    name:    Molybdenum
+    id:      296a29d4664fe6c6f68623909fe0870f
+    Z:       42.0
+    valence: 14
+    core:    28
+    charge:  0.0  # [|e|]
+    file:    /root/mamba/envs/gpaw26/lib/python3.12/site-packages/gpaw_data/setups/Mo.PBE.gz
+    compensation charges:
+      type: gauss
+      rc: 0.38  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 2.16  # [Å]
+      core: 1.42  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   4s |  2.000 |     -64.307 |    1.238 |
+    |   5s |  1.000 |      -4.084 |    1.238 |
+    |   4p |  6.000 |     -38.491 |    1.296 |
+    |   5p |  0.000 |      -1.044 |    1.296 |
+    |   4d |  5.000 |      -3.754 |    1.296 |
+    |    d |        |      23.458 |    1.296 |
+  
+    Using partial waves for Mo as LCAO basis
+
+  S:
+    name:    Sulfur
+    id:      ca434db9faa07220b7a1d8cb6886b7a9
+    Z:       16.0
+    valence: 6
+    core:    10
+    charge:  0.0  # [|e|]
+    file:    /root/mamba/envs/gpaw26/lib/python3.12/site-packages/gpaw_data/setups/S.PBE.gz
+    compensation charges:
+      type: gauss
+      rc: 0.24  # [Å]
+      lmax: 2
+    cutoffs:
+      filter: 1.77  # [Å]
+      core: 1.66  # [Å]
+    projectors
+    | kind |    occ | energy [eV] | rcut [Å] |
+    |------|--------|-------------|----------|
+    |   3s |  2.000 |     -17.254 |    0.974 |
+    |   3p |  4.000 |      -7.008 |    0.979 |
+    |    s |        |       9.957 |    0.974 |
+    |    p |        |      20.203 |    0.979 |
+    |    d |        |       0.000 |    0.900 |
+  
+    Using partial waves for S as LCAO basis
+
+Reference energy: -131849.312427  # eV
+
+eigensolver:
+  PPCG
+  Converge bands: occupied
+  niter=2
+  
+density mixing:
+  MSR1-Mixer
+  Pratt-step length: 0.05
+  Maximum mixing coefficient: 0.75
+  Old densities: 10
+  SVD Regularization: 0.005
+  Good broyden scale: 1.0
+  Trust region scale: 1.0
+  Backstep threshold: 4.0
+  History deletion threshold: 6.0
+  Fourier metric: weight=20.0, sigma=0.015
+  
+occupation numbers:
+  Fermi-Dirac:
+    width: 0.0100  # eV
+  
+
+poisson solver:
+  ecut: 4000.0  # eV
+
+xc functional:
+  name: PBE with 2 nearest neighbor stencil
+
+Initialization done in: 0.878 s
+
+convergence criteria:
+- Maximum [total energy] change in last 3 cyles: 0.0005 eV / valence electron
+- Maximum integral of absolute [dens]ity residual: 1e-06 electrons / valence electron
+- Maximum integral of absolute [eigenst]ate residual squared: 4e-08 eV^2 / valence electron
+maximum number of iterations: 333
+
+SCF iterations
+|iter     |     time |      energy | eigst |  dens |
+|---------|----------|-------------|-------|-------|
+|iter:   1| 15:30:12 |  -23.756701 | +0.37 |       |
+|iter:   2| 15:30:13 |  -23.211727 | -1.19 | -0.97 |
+|iter:   3| 15:30:13 |  -22.124617 | -0.96 | -1.04 |
+|iter:   4| 15:30:14 |  -22.102955 | -1.99 | -1.50 |
+|iter:   5| 15:30:15 |  -22.103475 | -2.82 | -1.82 |
+|iter:   6| 15:30:15 |  -22.103405c| -3.83 | -2.61 |
+|iter:   7| 15:30:16 |  -22.103320c| -4.41 | -2.92 |
+|iter:   8| 15:30:17 |  -22.103310c| -5.37 | -3.38 |
+|iter:   9| 15:30:18 |  -22.103310c| -6.45 | -4.18 |
+|iter:  10| 15:30:18 |  -22.103310c| -7.27 | -4.84 |
+|iter:  11| 15:30:19 |  -22.103310c| -7.90c| -5.51 |
+|iter:  12| 15:30:19 |  -22.103310c| -8.18c| -6.31c|
+
+Converged in 12 steps
+SCF loop duration: 8.114 s (0.676 s/step)
+Energy contributions relative to reference atoms: (reference = -131849.312427)
+
+Energy contributions:
+  Kinetic:           -2.620502
+  Coulomb:           -4.082869
+  Zero:              -0.137254
+  External:           0.000000
+  Xc:               -15.262685
+  Entropy:           -0.000000
+  Spinorbit:          0.000000
+  -----------------------------
+  Free energy:      -22.103310
+  Extrapolated:     -22.103310
+
+dipole moment: (-2.372282, -12.290641, 0.000005)  # |e|*Ang
+
+
+Fermi level: 0.205
+Eigenvalues  # (at kpt = [-0.000, -0.000, 0.000])
+| band index |      eig [eV] | occ [0-2] |
+|------------|---------------|-----------|
+|          0 |       -62.249 |     2.000 |
+|        ... |               |           |
+|          5 |       -14.193 |     2.000 |
+|          6 |        -6.921 |     2.000 |
+|          7 |        -3.793 |     2.000 |
+|          8 |        -3.793 |     2.000 |
+|          9 |        -3.220 |     2.000 |
+|         10 |        -2.699 |     2.000 |
+|         11 |        -2.699 |     2.000 |
+|         12 |        -1.470 |     2.000 |
+|         13 |         1.465 |     0.000 |
+|         14 |         1.465 |     0.000 |
+|         15 |         1.657 |     0.000 |
+|         16 |         1.657 |     0.000 |
+|         17 |         4.018 |     0.000 |
+|         18 |         4.295 |     0.000 |
+|         19 |         4.936 |     0.000 |
+
+
+Gap: 1.767 eV
+Transition (v -> c):
+  (s=0, k=9, n=12, [0.33, 0.33, 0.00]) -> (s=0, k=9, n=13, [0.33, 0.33, 0.00])
+No difference between direct/indirect transitions
+
+Forces  # eV/Ang
+|       x |       y |        z |
+|---------|---------|----------|
+| 0.00000 | 0.00000 |  0.00000 |  # Mo   0
+| 0.00000 | 0.00000 | -0.24839 |  # S    1
+| 0.00000 | 0.00000 |  0.24839 |  # S    2
+
+
+Force computation time: 0.031  # s
+# Writing to out/modes_mos2_pw.gpw (mode='')
+
+
+timing:  # [seconds]
+  Total:  61.184  # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Init:    0.561  # ╸
+  SCF:     8.114  # ━━━━━━━╸
+  Forces:  0.031  # 
+
+Max RSS: 277.723  # MiB
