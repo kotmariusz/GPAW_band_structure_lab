@@ -315,6 +315,7 @@ td.okc { background: light-dark(#bfe6cb, #1a5135); font-weight: 600; color: var(
 
 /* formulas */
 .eq { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 44px; margin-block: .9em; max-width: 100% }
+.band > .eq { max-width: 1240px }
 /* KaTeX ends sub- and superscripts with an empty strip of 2 px that sticks out of the formula. Without the padding every such formula gets a scrollbar. */
 .eq > span { display: block; overflow-x: auto; overflow-y: hidden; padding: 2px 4px 2px 0 }
 .eq .katex-display { margin: 0; text-align: left }
