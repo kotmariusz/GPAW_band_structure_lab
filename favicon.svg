@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Two bands and the gap between them, inside a hexagonal Brillouin zone. -->
+  <clipPath id="zone"><path d="M32 3.2 57 17.6V46.4L32 60.8 7 46.4V17.6Z"/></clipPath>
+  <path d="M32 2 58 17V47L32 62 6 47V17Z" fill="#007f9e" stroke="#007f9e" stroke-width="4" stroke-linejoin="round"/>
+  <g clip-path="url(#zone)" fill="none" stroke-width="9">
+    <path d="M7 0Q32 47 57 0" stroke="#ffcf45"/>
+    <path d="M7 64Q32 17 57 64" stroke="#f1fbfa"/>
+  </g>
+</svg>
