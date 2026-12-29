@@ -1,3 +1,6 @@
+// The Bravais lattices of ASE, rewritten in JavaScript in December 2026. ASE: Copyright 2008, 2009 CAMd and the ASE developers,
+// LGPL 2.1 or later. This version: GPL 3.0 or later, which section 3 of the LGPL allows. See LICENSE.
+//
 // The Bravais lattices: cells, zone variants, special points and standard paths.
 // Same conventions as ase.lattice, which follows Setyawan and Curtarolo,
 // Computational Materials Science 49, 299 (2010). Pure functions, tested against ASE.

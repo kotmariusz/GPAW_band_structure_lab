@@ -1,3 +1,6 @@
+// The optimisers of ASE, rewritten in JavaScript in December 2026. ASE: Copyright 2008, 2009 CAMd and the ASE developers,
+// LGPL 2.1 or later. This version: GPL 3.0 or later, which section 3 of the LGPL allows. See LICENSE.
+//
 // The optimisers of ASE on an energy surface with two coordinates: same formulas, same default settings.
 // Pure functions. The tests compare every step with ASE.
 //

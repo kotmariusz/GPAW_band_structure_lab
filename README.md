@@ -114,11 +114,19 @@ results from here in a thesis, cite the originals: GPAW ([10.1063/5.0182685](htt
 Similar projects, such as the GPAW course of P. Schindler, the Band Structure Lab of nanoHUB and OSSCAR, are listed at
 the end of that page. No text, code or picture was taken from them.
 
-## Code of others
+## Licence
+
+Copyright (C) 2026 Mariusz Kot and, for the parts listed below, their authors.
+
+You may use, copy, change and share everything here, also commercially, under the
+[GNU General Public License](LICENSE), version 3 or any later version. If you share a changed version, keep the same
+licence, say what you changed and give access to the source. There is no warranty.
+
+These parts come from others:
 
 - `js/optim.js` and `js/bravais.js` are parts of ASE rewritten in JavaScript: the optimisers, and the lattices with their
-  special points. ASE has the licence LGPL 2.1 or later, so these two files have to stay under it or under the GPL.
-- `vendor/katex/` is KaTeX under the MIT licence. Its style sheet names only the WOFF2 fonts, the rest is unchanged.
+  special points. ASE has the licence LGPL 2.1 or later, which allows the GPL for such versions.
+- `vendor/katex/` is KaTeX and keeps its MIT licence. Its style sheet names only the WOFF2 fonts, the rest is unchanged.
 - The typeface IBM Plex is loaded from Google Fonts. It has the SIL Open Font License.
 - The scripts import GPAW, which has the licence GPL 3.0 or later.
 
