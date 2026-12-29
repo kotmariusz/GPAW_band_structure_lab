@@ -1,5 +1,9 @@
 # Band structure lab
 
+### ▶ Open the interactive app: <https://kotmariusz.github.io/GPAW_band_structure_lab/>
+
+[![The app: the crystal and the Brillouin zone of graphene in 3D](preview.png)](https://kotmariusz.github.io/GPAW_band_structure_lab/)
+
 An interactive course on band structure calculations with density functional theory, written for
 [GPAW](https://gpaw.readthedocs.io) and [ASE](https://ase-lib.org). It runs in the browser, also on a phone.
 It writes and explains scripts; it does not run them.
@@ -36,8 +40,10 @@ It writes and explains scripts; it does not run them.
 
 ## Open it
 
-A double click on `index.html` is not enough, because browsers do not let a page opened from disk load its scripts and
-data. Start a small web server in this folder:
+The app is online at <https://kotmariusz.github.io/GPAW_band_structure_lab/>. There is nothing to install.
+
+It also runs on your own computer. A double click on `index.html` is not enough, because browsers do not let a page
+opened from disk load its scripts and data. Start a small web server in this folder:
 
     python -m http.server
 
