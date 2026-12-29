@@ -181,7 +181,7 @@ i.fun { font-style: normal; color: light-dark(#00606f, #6fd3e0) }
 @media (min-width: 380px) { .settings .wide { grid-column: span 2 } }
 
 /* course */
-.levels { display: grid; gap: 0; border-top: 1px solid var(--line); max-width: none; padding: 0; list-style: none }
+.levels { display: grid; gap: 0; border-top: 1px solid var(--line); max-width: 1240px; padding: 0; list-style: none }
 .levels a { display: grid; grid-template-columns: 54px minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 16px 4px; text-decoration: none; color: inherit; border-bottom: 1px solid var(--line) }
 .levels a:hover { background: var(--tint) }
 .levels .no { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font: 700 20px var(--head); background: var(--tint); color: var(--ink) }
@@ -345,7 +345,7 @@ td.okc { background: light-dark(#bfe6cb, #1a5135); font-weight: 600; color: var(
 @media (max-width: 820px) { .flow { grid-template-columns: minmax(0, 1fr) } .flow > .det { grid-column: 1; grid-row: auto; margin: 6px 0 22px } }
 .chapters a { grid-template-columns: minmax(0, 1fr) auto }
 .film.one video { max-width: 860px }
-.band > table { margin-inline: 0 auto }
+.band > table { margin-inline: max(0px, (100% - 1240px) / 2) auto }
 table.wide { min-width: 620px }
 table.wide td { vertical-align: top }
 .gapped { padding-left: 1.2em; display: grid; gap: 10px }
